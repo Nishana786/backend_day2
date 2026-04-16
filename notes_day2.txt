@@ -1,0 +1,36 @@
+Day 2 Notes
+
+Backend:
+Backend is the server side of an application. It handles data and logic.
+
+Server:
+Server receives request and sends response.
+
+API:
+API is used for communication between applications.
+
+REST:
+REST is a way to build APIs using HTTP methods.
+
+HTTP Methods:
+GET - fetch data
+POST - create data
+PUT - update full data
+PATCH - update partial data
+DELETE - delete data
+
+Status Codes:
+200 - success
+201 - created
+404 - not found
+500 - server error
+
+JSON:
+JSON is a data format used in APIs.
+Example:
+{"name": "Arun"}
+
+My Learning:
+I learned how APIs work.
+I used Postman to test APIs.
+I used Python to call APIs.
